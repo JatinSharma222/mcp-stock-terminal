@@ -1,0 +1,9 @@
+.venv/
+.env
+session.json
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+BUILD_GUIDE.md
+context.md
